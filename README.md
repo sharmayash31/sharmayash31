@@ -19,8 +19,11 @@ I am a passionate learner currently focused on mastering **Data Structures & Alg
 ---
 
 ### 📊 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=[yashsharma31]&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=[yashsharma31]&layout=compact&theme=radical)
+### 📊 GitHub Journey
+<p align="left">
+<img src="https://github-readme-stats.vercel.app/api?username=sharmayash31&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Yash's Stats" height="180px" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharmayash31&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180px" />
+</p>
 
 ---
 
